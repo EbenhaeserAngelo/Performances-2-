@@ -1,0 +1,6 @@
+streamlit
+pandas
+scklearn
+joblib
+preprocessing
+utils
